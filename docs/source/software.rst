@@ -58,4 +58,8 @@ The second is:
 
 Modules in this set were compiled on ``epyc9k`` processors, optimising them for execution on the newer HPE Cray XD225 nodes. It is likely that this software, or software linking these libraries, will **not** run on the older HPE Apollo XL225 nodes, but it may run faster on the newer nodes.
 
+By default, the ``module`` environment will likely select modules from the first directory it finds in the ``MODULEPATH``, which runs the risk of selecting the wrong module for your use case. To be sure of getting modules from the right set, you can specify which set to use (or not use) via the ``module use`` and ``module unuse`` commands. For example, to be sure of using modules that can be used on both the Apollo and Cray nodes:
 
+.. code-block:: choose
+
+   module use   /opt/gridware/subscribed/etc/modulefiles/linux-rocky9-x86_64_v3
