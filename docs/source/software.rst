@@ -5,7 +5,7 @@ Users may install software themselves in their home space or data space, so long
 
 Centralised software on Prospero is installed by Alces Flight within their ``gridware`` environment. We recommend starting the gridware within your startup script (e.g. ``.bash_profile``) with
 
-.. code-block:: flight-start
+.. code-block:: bash
 
     flight start
     flight env activate gridware
@@ -19,13 +19,13 @@ Modules
 
 Starting ``gridware`` makes the ``module`` command available, which provides access to common packages and libraries. To see a list of available modules, issue the command:
 
-.. code-block:: modules
+.. code-block:: bash
 
     module avail
 
 To then load, for example, the latest available version of ``python3``, one can issue the command:
 
-.. code-block:: python3
+.. code-block:: bash
     
     module load apps/python3
 
@@ -44,15 +44,15 @@ Unless otherwise specified, the compilers (the program that converts source code
 
 The first is:
 
-.. code-block:: agnostic
+.. code-block:: bash
     
     /opt/gridware/subscribed/etc/modulefiles/linux-rocky9-x86_64_v3
 
-Modules in this set were compiled on ``epyc7k`` processors, making the software/libraries agnostic to which nodes the code is run on, as the newer ``epyc9k`` processors can run code compiled on older epyc processors.
+Modules in this set were compiled with an ``x86_64_v3`` target, making the software/libraries agnostic to which nodes the code is run on.
 
 The second is:
 
-.. code-block:: zen4
+.. code-block:: bash
     
     /opt/gridware/subscribed/etc/modulefiles/linux-rocky9-zen4
 
@@ -62,7 +62,7 @@ By default, the ``module`` environment will likely select modules from the first
 
 For example, after starting gridware, you will have available modules from both sets, as you will be able to see with the ``module avail`` command. To then be sure of using modules that can be used on both the Apollo and Cray nodes, you should "unuse" the Cray-specific set and then select your modules, e.g.
 
-.. code-block:: choose
+.. code-block:: bash
 
    module purge 
    module unuse   /opt/gridware/subscribed/etc/modulefiles/linux-rocky9-zen4
@@ -70,7 +70,7 @@ For example, after starting gridware, you will have available modules from both 
 
 If you subsequently want to switch to the Cray-specific set, you can "unuse" the agnostic set and "use" the specific set:
 
-.. code-block:: choose-again
+.. code-block:: bash
 
    module purge 
    module unuse   /opt/gridware/subscribed/etc/modulefiles/linux-rocky9-x86_64_v3
