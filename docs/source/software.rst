@@ -70,6 +70,8 @@ For example, after starting gridware, you will have available modules from both 
 
 If you subsequently want to switch to the Cray-specific set, you can "unuse" the agnostic set and "use" the specific set:
 
+.. code-block:: choose-again
+
    module purge 
    module unuse   /opt/gridware/subscribed/etc/modulefiles/linux-rocky9-x86_64_v3
    module use   /opt/gridware/subscribed/etc/modulefiles/linux-rocky9-zen4
