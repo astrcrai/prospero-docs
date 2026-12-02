@@ -31,7 +31,7 @@ To then load, for example, the latest available version of ``python3``, one can 
 
 For more information on modules, see `this link <https://modules.readthedocs.io/en/latest/>`_. Below we provide recommended module lists for use with popular software packages on Prospero. 
 
-Modules for different Prospero processor types
+Modules for Prospero's different processor types
 -------
 
 Some modules will activate software/libraries that are **compiled**, as opposed to interpreted. 
