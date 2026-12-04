@@ -48,7 +48,7 @@ The first is:
     
     /opt/gridware/subscribed/etc/modulefiles/linux-rocky9-x86_64_v3
 
-Modules in this set were compiled for an ``x86_64_v3`` target, making the software/libraries compatible with the processors of both the Apollo and Cray nodes. Unless you specifically wish to take advantage of the instruction set of the ``epyc9k`` (also known as ``zen4``) processors, it is recommended that you use these modules, and that you compile your codes for an ``x86_64_v3`` target, e.g. with the ``gcc`` or ``icx`` compilers using ``-march=x86_64_v3``, or if using the older ``icc`` compiler use ``-march=core-avx2``.
+Modules in this set were compiled for an ``x86_64_v3`` target, making the software/libraries compatible with the processors of both the Apollo and Cray nodes. Unless you wish to take advantage of instructions specific to the ``epyc9k`` (also known as ``zen4``) processors, **it is recommended that you use these modules**, and that you compile your codes for an ``x86_64_v3`` target, e.g. with the ``gcc`` or ``icx`` compilers using ``-march=x86_64_v3``, or if using the older ``icc`` compiler use ``-march=core-avx2``.
 
 The second is:
 
