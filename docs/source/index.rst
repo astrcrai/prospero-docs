@@ -64,6 +64,7 @@ Contents
   modules-arepo
   modules-starccmplus
   modules-swift
+  software-swift-tools
 
 .. toctree::
   :maxdepth: 2
