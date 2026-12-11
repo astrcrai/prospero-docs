@@ -64,6 +64,7 @@ Contents
   modules-arepo
   modules-starccmplus
   modules-swift
+  ai-agents  
 
 .. toctree::
   :maxdepth: 2
