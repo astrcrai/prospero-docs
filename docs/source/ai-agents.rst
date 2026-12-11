@@ -1,4 +1,4 @@
-.. _responsible-ai-agents:
+.. _ai-agents:
 
 Responsible use of AI agents
 ============================
