@@ -63,7 +63,7 @@ Contents
   modules-anaconda
   modules-arepo
   modules-starccmplus
-  modules-swift
+  software-swift-tools
   ai-agents  
 
 .. toctree::
