@@ -65,6 +65,7 @@ Contents
   modules-starccmplus
   modules-swift
   software-swift-tools
+  ai-agents  
 
 .. toctree::
   :maxdepth: 2
