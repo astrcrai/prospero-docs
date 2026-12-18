@@ -8,8 +8,8 @@ so you can choose the right resources for your jobs.
 
 .. .. TODO: update the "as of" date below whenever node counts change.
 
-As of Q3/2025, Prospero comprises over 5000 compute cores and provides
-approximately 45 million core hours per year to the LJMU research
+As of December 2026, Prospero comprises over 6,500 compute cores and provides
+approximately 57 million core hours per year to the LJMU research
 community.
 
 .. contents:: On this page
@@ -31,7 +31,7 @@ generation and interconnect speed:
 There are also two first generation nodes (with ``epyc7k`` processors) that have large memory footprints: one has 1.5TB and the other has 2.0TB.
 
 Prospero has two GPU-accelerated servers: a first generation Apollo 6500 server with
-four NVIDIA A100 GPUs and ``epyc7k`` processors, and a second generation DL380 server with four NVIDIA H200 GPUs and ``epyc9k`` processors.
+four NVIDIA A100 GPUs and ``epyc7k`` processors, and a second generation DL380 server with four NVIDIA H200 GPUs and Intel Xeon 6710E processors.
 
 .. list-table:: Compute nodes at a glance
    :header-rows: 1
@@ -51,7 +51,7 @@ four NVIDIA A100 GPUs and ``epyc7k`` processors, and a second generation DL380 s
      - --
    * - Standard (Cray)
      - ``epyc9k``
-     - 13
+     - 25
      - 128
      - 768 GB
      - --
@@ -74,7 +74,7 @@ four NVIDIA A100 GPUs and ``epyc7k`` processors, and a second generation DL380 s
      - 1.0 TB
      - 4x A100 80 GB
    * - GPU (Cray)
-     - Intel Xeon 6710E
+     - ``Intel Xeon 6710E``
      - 1
      - 128
      - 1.0TB
@@ -94,7 +94,7 @@ Standard compute nodes
      - Cray (``epyc9k``)
    * - Number of nodes
      - 52
-     - 13
+     - 25
    * - Server
      - HPE ProLiant XL225n Gen10+
      - HPE Cray XD225v
@@ -160,8 +160,8 @@ GPU-accelerated nodes
    :widths: 22 39 39
 
    * -
-     - Apollo (``epyc7k``)
-     - Cray (``epyc9k``)
+     - Apollo
+     - Cray
    * - Server
      - HPE ProLiant XL675 Gen10+
      - HPE ProLiant DL380 Gen 12 
