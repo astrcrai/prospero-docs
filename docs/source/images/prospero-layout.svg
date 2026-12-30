@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 898" width="800" height="898" role="img" aria-labelledby="t d" font-family="Lato, Arial, Helvetica, sans-serif">
+<title id="t">Layout of the Prospero HPC facility</title>
+<desc id="d">Users log in to the login node, submit jobs through SLURM to the compute nodes, and use storage shared by all nodes.</desc>
+<style>.c{font-family:Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:.88em}.n{stroke:#1f5f8b;stroke-width:8;stroke-dasharray:8 3}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2933"/></marker></defs>
+<rect width="800" height="898" fill="#fff"/>
+<rect x="28" y="12" width="244" height="48" rx="8" fill="#fff" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="150" y="42" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="700">Your computer</text>
+<rect x="8" y="112" width="784" height="778" rx="12" fill="#f4f7f9" stroke="#7b8794" stroke-width="1.5"/>
+<text x="776" y="138" font-size="18" fill="#1f5f8b" text-anchor="end" font-weight="700">Prospero</text>
+<path d="M150 60V150" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a)"/>
+<text x="164" y="91" font-size="14" fill="#1f2933" text-anchor="start">Log in with SSH to <tspan class="c">prospero2.ljmu.ac.uk</tspan>, port 10022</text>
+<rect x="28" y="156" width="688" height="76" rx="8" fill="#fff" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="42" y="182" font-size="16" fill="#1f2933" text-anchor="start" font-weight="700">Login node (<tspan class="c">login3</tspan>)</text>
+<text x="42" y="204" font-size="14" fill="#1f2933" text-anchor="start">Edit files, compile code, move data and submit jobs.</text>
+<text x="42" y="222" font-size="14" fill="#52606d" text-anchor="start">Shared by everyone, so don't run heavy work here.</text>
+<path d="M150 232V288" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a)"/>
+<text x="164" y="265" font-size="14" fill="#1f2933" text-anchor="start">You submit a job; the SLURM scheduler starts it when nodes are free</text>
+<rect x="28" y="294" width="688" height="402" rx="8" fill="#fff" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="42" y="320" font-size="16" fill="#1f2933" text-anchor="start" font-weight="700">Compute nodes</text>
+<text x="180" y="320" font-size="14" fill="#52606d" text-anchor="start">Where your jobs run</text>
+<path class="n" d="M610 315h8"/>
+<text x="624" y="320" font-size="14" fill="#52606d" text-anchor="start">= 1 node</text>
+<rect x="42" y="334" width="374" height="112" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="56" y="357" font-size="15" fill="#1f2933" text-anchor="start" font-weight="700">Standard: Apollo (<tspan class="c">epyc7k</tspan>)</text>
+<text x="56" y="378" font-size="14" fill="#1f2933" text-anchor="start">52 nodes: 64 cores, 512 GB each</text>
+<path class="n" d="M56 393h283M56 404h283"/>
+<text x="56" y="434" font-size="14" fill="#1f2933" text-anchor="start">Partitions: <tspan class="c">nodes</tspan>, <tspan class="c">long</tspan>, <tspan class="c">test</tspan></text>
+<path d="M102 446V458" stroke="#1f5f8b" stroke-width="3"/>
+<rect x="432" y="334" width="270" height="112" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="446" y="357" font-size="15" fill="#1f2933" text-anchor="start" font-weight="700">Standard: Cray (<tspan class="c">epyc9k</tspan>)</text>
+<text x="446" y="378" font-size="14" fill="#1f2933" text-anchor="start">25 nodes: 128 cores, 768 GB each</text>
+<path class="n" d="M446 393h140M446 404h129"/>
+<text x="446" y="434" font-size="14" fill="#1f2933" text-anchor="start">Partitions: <tspan class="c">nodes</tspan>, <tspan class="c">long</tspan></text>
+<path d="M492 446V458" stroke="#1f5f8b" stroke-width="3"/>
+<rect x="42" y="458" width="374" height="32" rx="6" fill="#1f5f8b" stroke="#1f5f8b" stroke-width="1.2"/>
+<text x="229.0" y="479" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">InfiniBand: HDR100</text>
+<rect x="432" y="458" width="270" height="32" rx="6" fill="#1f5f8b" stroke="#1f5f8b" stroke-width="1.2"/>
+<text x="567.0" y="479" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">InfiniBand: HDR200 or NDR200</text>
+<rect x="42" y="526" width="181" height="144" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="56" y="549" font-size="15" fill="#1f2933" text-anchor="start" font-weight="700">High memory</text>
+<path class="n" d="M56 564h19"/>
+<text x="82" y="569" font-size="14" fill="#1f2933" text-anchor="start">2 nodes</text>
+<text x="56" y="591" font-size="14" fill="#1f2933" text-anchor="start">64 or 128 cores</text>
+<text x="56" y="611" font-size="14" fill="#1f2933" text-anchor="start">1.5 or 2 TB memory</text>
+<text x="56" y="631" font-size="14" fill="#1f2933" text-anchor="start">InfiniBand: HDR100</text>
+<text x="56" y="657" font-size="14" fill="#1f2933" text-anchor="start">Partition: <tspan class="c">himem</tspan></text>
+<rect x="235" y="526" width="181" height="144" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="249" y="549" font-size="15" fill="#1f2933" text-anchor="start" font-weight="700">GPU: A100</text>
+<path class="n" d="M249 564h8"/>
+<text x="264" y="569" font-size="14" fill="#1f2933" text-anchor="start">1 node</text>
+<text x="249" y="591" font-size="14" fill="#1f2933" text-anchor="start">4 GPUs, 80 GB each</text>
+<text x="249" y="611" font-size="14" fill="#1f2933" text-anchor="start">16 cores, 1 TB memory</text>
+<text x="249" y="631" font-size="14" fill="#1f2933" text-anchor="start">InfiniBand: HDR100</text>
+<text x="249" y="657" font-size="14" fill="#1f2933" text-anchor="start">Partition: <tspan class="c">gpu-a100</tspan></text>
+<rect x="432" y="526" width="270" height="144" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="446" y="549" font-size="15" fill="#1f2933" text-anchor="start" font-weight="700">GPU: H200</text>
+<path class="n" d="M446 564h8"/>
+<text x="461" y="569" font-size="14" fill="#1f2933" text-anchor="start">1 node</text>
+<text x="446" y="591" font-size="14" fill="#1f2933" text-anchor="start">4 GPUs, 140 GB each</text>
+<text x="446" y="611" font-size="14" fill="#1f2933" text-anchor="start">128 cores, 1 TB memory</text>
+<text x="446" y="631" font-size="14" fill="#1f2933" text-anchor="start">InfiniBand: NDR200</text>
+<text x="446" y="657" font-size="14" fill="#1f2933" text-anchor="start">Partition: <tspan class="c">gpu-h200</tspan></text>
+<text x="372" y="513" font-size="14" fill="#1f2933" text-anchor="middle">These two networks are not linked, so keep each parallel job on one node type</text>
+<path d="M150 702V746" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="164" y="729" font-size="14" fill="#1f2933" text-anchor="start">Jobs read and write files</text>
+<rect x="28" y="752" width="744" height="122" rx="8" fill="#fff" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="42" y="778" font-size="16" fill="#1f2933" text-anchor="start" font-weight="700">Shared storage</text>
+<text x="180" y="778" font-size="14" fill="#52606d" text-anchor="start">The same files on the login and compute nodes</text>
+<rect x="42" y="790" width="214" height="72" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="54" y="811" font-size="14" fill="#1f2933" text-anchor="start" font-weight="700">Home: <tspan class="c">/users</tspan></text>
+<text x="54" y="831" font-size="14" fill="#1f2933" text-anchor="start">Scripts and code</text>
+<text x="54" y="851" font-size="14" fill="#1f2933" text-anchor="start">Small; backed up daily</text>
+<rect x="268" y="790" width="224" height="72" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="280" y="811" font-size="14" fill="#1f2933" text-anchor="start" font-weight="700">Scratch: <tspan class="c">/mnt/scratch</tspan></text>
+<text x="280" y="831" font-size="14" fill="#1f2933" text-anchor="start">Working data (3.6 PB)</text>
+<text x="280" y="851" font-size="14" fill="#1f2933" text-anchor="start">Not backed up</text>
+<rect x="504" y="790" width="254" height="72" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="516" y="811" font-size="14" fill="#1f2933" text-anchor="start" font-weight="700">Other data areas</text>
+<text x="516" y="831" font-size="14" fill="#1f2933" text-anchor="start"><tspan class="c">/mnt/data1</tspan>: legacy</text>
+<text x="516" y="851" font-size="14" fill="#1f2933" text-anchor="start"><tspan class="c">/mnt/aridata1</tspan>: ARI only</text>
+<path d="M722 194H746V746" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+</svg>
