@@ -20,6 +20,14 @@ community.
 Overview
 --------
 
+.. only:: html
+
+   .. figure:: images/prospero-layout.svg
+      :width: 100%
+      :alt: Users log in to login3 over SSH and submit jobs through SLURM to the compute nodes. The login and compute nodes share the same storage.
+
+      How Prospero fits together. Each small square is one compute node.
+
 Prospero has two generations of compute nodes, which differ in processor
 generation and interconnect speed:
 
@@ -179,7 +187,7 @@ GPU-accelerated nodes
      - 4x NVIDIA H200 140GB
    * - Local storage
      - 1.9 TB SATA SSD
-     - 15 TB TB NVMe
+     - 15 TB NVMe
    * - Interconnect
      - HDR100 InfiniBand
      - NDR200 Infiniband
