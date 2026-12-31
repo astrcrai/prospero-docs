@@ -21,47 +21,49 @@
 <text x="180" y="320" font-size="14" fill="#52606d" text-anchor="start">Where your jobs run</text>
 <path class="n" d="M610 315h8"/>
 <text x="624" y="320" font-size="14" fill="#52606d" text-anchor="start">= 1 node</text>
-<rect x="42" y="334" width="374" height="112" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
+<rect x="42" y="334" width="374" height="128" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
 <text x="56" y="357" font-size="15" fill="#1f2933" text-anchor="start" font-weight="700">Standard: Apollo (<tspan class="c">epyc7k</tspan>)</text>
 <text x="56" y="378" font-size="14" fill="#1f2933" text-anchor="start">52 nodes: 64 cores, 512 GB each</text>
-<path class="n" d="M56 393h283M56 404h283"/>
-<text x="56" y="434" font-size="14" fill="#1f2933" text-anchor="start">Partitions: <tspan class="c">nodes</tspan>, <tspan class="c">long</tspan>, <tspan class="c">test</tspan></text>
-<path d="M102 446V458" stroke="#1f5f8b" stroke-width="3"/>
-<rect x="432" y="334" width="270" height="112" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="56" y="397" font-size="14" fill="#1f2933" text-anchor="start" font-weight="700">Total: 3,328 cores</text>
+<path class="n" d="M56 410h283M56 421h283"/>
+<text x="56" y="450" font-size="14" fill="#1f2933" text-anchor="start">Partitions: <tspan class="c">nodes</tspan>, <tspan class="c">long</tspan>, <tspan class="c">test</tspan></text>
+<path d="M102 462V474" stroke="#1f5f8b" stroke-width="3"/>
+<rect x="432" y="334" width="270" height="128" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
 <text x="446" y="357" font-size="15" fill="#1f2933" text-anchor="start" font-weight="700">Standard: Cray (<tspan class="c">epyc9k</tspan>)</text>
 <text x="446" y="378" font-size="14" fill="#1f2933" text-anchor="start">25 nodes: 128 cores, 768 GB each</text>
-<path class="n" d="M446 393h140M446 404h129"/>
-<text x="446" y="434" font-size="14" fill="#1f2933" text-anchor="start">Partitions: <tspan class="c">nodes</tspan>, <tspan class="c">long</tspan></text>
-<path d="M492 446V458" stroke="#1f5f8b" stroke-width="3"/>
-<rect x="42" y="458" width="374" height="32" rx="6" fill="#1f5f8b" stroke="#1f5f8b" stroke-width="1.2"/>
-<text x="229.0" y="479" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">InfiniBand: HDR100</text>
-<rect x="432" y="458" width="270" height="32" rx="6" fill="#1f5f8b" stroke="#1f5f8b" stroke-width="1.2"/>
-<text x="567.0" y="479" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">InfiniBand: HDR200 or NDR200</text>
-<rect x="42" y="526" width="181" height="144" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
-<text x="56" y="549" font-size="15" fill="#1f2933" text-anchor="start" font-weight="700">High memory</text>
-<path class="n" d="M56 564h19"/>
-<text x="82" y="569" font-size="14" fill="#1f2933" text-anchor="start">2 nodes</text>
-<text x="56" y="591" font-size="14" fill="#1f2933" text-anchor="start">64 or 128 cores</text>
-<text x="56" y="611" font-size="14" fill="#1f2933" text-anchor="start">1.5 or 2 TB memory</text>
-<text x="56" y="631" font-size="14" fill="#1f2933" text-anchor="start">InfiniBand: HDR100</text>
-<text x="56" y="657" font-size="14" fill="#1f2933" text-anchor="start">Partition: <tspan class="c">himem</tspan></text>
-<rect x="235" y="526" width="181" height="144" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
-<text x="249" y="549" font-size="15" fill="#1f2933" text-anchor="start" font-weight="700">GPU: A100</text>
-<path class="n" d="M249 564h8"/>
-<text x="264" y="569" font-size="14" fill="#1f2933" text-anchor="start">1 node</text>
-<text x="249" y="591" font-size="14" fill="#1f2933" text-anchor="start">4 GPUs, 80 GB each</text>
-<text x="249" y="611" font-size="14" fill="#1f2933" text-anchor="start">16 cores, 1 TB memory</text>
-<text x="249" y="631" font-size="14" fill="#1f2933" text-anchor="start">InfiniBand: HDR100</text>
-<text x="249" y="657" font-size="14" fill="#1f2933" text-anchor="start">Partition: <tspan class="c">gpu-a100</tspan></text>
-<rect x="432" y="526" width="270" height="144" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
-<text x="446" y="549" font-size="15" fill="#1f2933" text-anchor="start" font-weight="700">GPU: H200</text>
-<path class="n" d="M446 564h8"/>
-<text x="461" y="569" font-size="14" fill="#1f2933" text-anchor="start">1 node</text>
-<text x="446" y="591" font-size="14" fill="#1f2933" text-anchor="start">4 GPUs, 140 GB each</text>
-<text x="446" y="611" font-size="14" fill="#1f2933" text-anchor="start">128 cores, 1 TB memory</text>
-<text x="446" y="631" font-size="14" fill="#1f2933" text-anchor="start">InfiniBand: NDR200</text>
-<text x="446" y="657" font-size="14" fill="#1f2933" text-anchor="start">Partition: <tspan class="c">gpu-h200</tspan></text>
-<text x="372" y="513" font-size="14" fill="#1f2933" text-anchor="middle">These two networks are not linked, so keep each parallel job on one node type</text>
+<text x="446" y="397" font-size="14" fill="#1f2933" text-anchor="start" font-weight="700">Total: 3,200 cores</text>
+<path class="n" d="M446 410h140M446 421h129"/>
+<text x="446" y="450" font-size="14" fill="#1f2933" text-anchor="start">Partitions: <tspan class="c">nodes</tspan>, <tspan class="c">long</tspan></text>
+<path d="M492 462V474" stroke="#1f5f8b" stroke-width="3"/>
+<rect x="42" y="474" width="374" height="32" rx="6" fill="#1f5f8b" stroke="#1f5f8b" stroke-width="1.2"/>
+<text x="229.0" y="495" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">InfiniBand: HDR100</text>
+<rect x="432" y="474" width="270" height="32" rx="6" fill="#1f5f8b" stroke="#1f5f8b" stroke-width="1.2"/>
+<text x="567.0" y="495" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">InfiniBand: HDR200 or NDR200</text>
+<rect x="42" y="542" width="181" height="144" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="56" y="565" font-size="15" fill="#1f2933" text-anchor="start" font-weight="700">High memory</text>
+<path class="n" d="M56 580h19"/>
+<text x="82" y="585" font-size="14" fill="#1f2933" text-anchor="start">2 nodes</text>
+<text x="56" y="607" font-size="14" fill="#1f2933" text-anchor="start">64 or 128 cores</text>
+<text x="56" y="627" font-size="14" fill="#1f2933" text-anchor="start">1.5 or 2 TB memory</text>
+<text x="56" y="647" font-size="14" fill="#1f2933" text-anchor="start">InfiniBand: HDR100</text>
+<text x="56" y="673" font-size="14" fill="#1f2933" text-anchor="start">Partition: <tspan class="c">himem</tspan></text>
+<rect x="235" y="542" width="181" height="144" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="249" y="565" font-size="15" fill="#1f2933" text-anchor="start" font-weight="700">GPU: A100</text>
+<path class="n" d="M249 580h8"/>
+<text x="264" y="585" font-size="14" fill="#1f2933" text-anchor="start">1 node</text>
+<text x="249" y="607" font-size="14" fill="#1f2933" text-anchor="start">4 GPUs, 80 GB each</text>
+<text x="249" y="627" font-size="14" fill="#1f2933" text-anchor="start">16 cores, 1 TB memory</text>
+<text x="249" y="647" font-size="14" fill="#1f2933" text-anchor="start">InfiniBand: HDR100</text>
+<text x="249" y="673" font-size="14" fill="#1f2933" text-anchor="start">Partition: <tspan class="c">gpu-a100</tspan></text>
+<rect x="432" y="542" width="270" height="144" rx="6" fill="#fafbfc" stroke="#9aa5b1" stroke-width="1.2"/>
+<text x="446" y="565" font-size="15" fill="#1f2933" text-anchor="start" font-weight="700">GPU: H200</text>
+<path class="n" d="M446 580h8"/>
+<text x="461" y="585" font-size="14" fill="#1f2933" text-anchor="start">1 node</text>
+<text x="446" y="607" font-size="14" fill="#1f2933" text-anchor="start">4 GPUs, 140 GB each</text>
+<text x="446" y="627" font-size="14" fill="#1f2933" text-anchor="start">128 cores, 1 TB memory</text>
+<text x="446" y="647" font-size="14" fill="#1f2933" text-anchor="start">InfiniBand: NDR200</text>
+<text x="446" y="673" font-size="14" fill="#1f2933" text-anchor="start">Partition: <tspan class="c">gpu-h200</tspan></text>
+<text x="372" y="529" font-size="14" fill="#1f2933" text-anchor="middle">These two networks are not linked, so keep each parallel job on one node type</text>
 <path d="M150 702V746" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
 <text x="164" y="729" font-size="14" fill="#1f2933" text-anchor="start">Jobs read and write files</text>
 <rect x="28" y="752" width="744" height="122" rx="8" fill="#fff" stroke="#9aa5b1" stroke-width="1.2"/>
